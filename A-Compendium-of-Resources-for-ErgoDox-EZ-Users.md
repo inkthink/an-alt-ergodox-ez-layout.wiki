@@ -17,7 +17,7 @@ Special Keys:
 Customization:
 * [Seth Herr's ErgoDox Keymap Repository](https://github.com/sethherr/ergodox_keymaps)
 * [Massdrop graphical configuration tool](https://www.massdrop.com/ext/ergodox)
-* Work-in-Progress, not yet functional: [Fusion Repository](https://github.com/ErgoDox-EZ/fusion) and [Demo](http://rocketcode.nl/fusion/)
+* Work-in-Progress: [Fusion Repository](https://github.com/ErgoDox-EZ/fusion) and [Demo](http://rocketcode.nl/fusion/)
 
 ### The Hardware
 The compact and ergonomic open-source ErgoDox mechanical keyboard, fully assembled with 
