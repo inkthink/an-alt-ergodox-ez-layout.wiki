@@ -13,3 +13,4 @@
 
 #### The ErgoDox experience
 * [Typing an DIY ErgoDox — video](https://www.youtube.com/watch?v=M8aQS4bRv6w)
+* [geekhack: How are you liking your ErgoDox?](https://geekhack.org/index.php?topic=42231.0)
