@@ -7,11 +7,8 @@
 * Default Firmware [Keyboard Layout](http://ergodox-ez.com/ergodox_ez_keymap_highres.png) as shipped
 
 Layout Features, Default:
-* Special Keyboard Layers: Coder symbol & keypad layer, Mouse and right-hand Media key layer, 
-Special Keys: 
-* [**Hyper**](http://brettterpstra.com/2012/12/08/a-useful-caps-lock-key/) Control, Shift, Option and Command] key, 
-* **Meh**: Alt+Ctrl+Shift
-* bilingual-friendly **Alt+Shift** key
+* Special Layers: Coder symbol & keypad layer, Mouse and right-hand Media key layer, 
+* Special Keys: [**Hyper**](http://brettterpstra.com/2012/12/08/a-useful-caps-lock-key/) (Control, Shift, Option and Command) key, **Meh** (Alt+Ctrl+Shift), bilingual-friendly **Alt+Shift** key
 * Other features: [Default Keymap](http://ergodox-ez.com/ergodox_ez_keymap_highres.png) as shipped
 
 Custom Layouts:
