@@ -1,6 +1,6 @@
-[(ErgoDox EZ campaign)](http://ergodox-ez.com/) 
+* [ErgoDox EZ campaign](http://ergodox-ez.com/) 
+* [Erez Zukerman](https://plus.google.com/+ErezZukerman)
 
-[Erez Zukerman](https://plus.google.com/+ErezZukerman)
 [contact@ergodox-ez.com](contact@ergodox-ez.com)
 
 [QMK firmware](https://github.com/jackhumbert/qmk_firmware/wiki)
