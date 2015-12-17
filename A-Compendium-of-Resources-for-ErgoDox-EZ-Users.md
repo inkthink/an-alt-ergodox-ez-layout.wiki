@@ -10,7 +10,7 @@
 ### The Hardware
 The compact and ergonomic open-source ErgoDox keyboard, fully assembled with 
 * mechanical key switches
-* USB jack (allows for custom USB cord lengths) with a standard cable to start
+* USB jack and starter cable (replace for cable for custom length)
 * two independent halves connected by a standard (easily replaceable) 3.5mm jack cable
 * a full 2-year manufacturer's warranty
 * an injection-molded ABS plastic case
