@@ -12,7 +12,8 @@ Special Keys:
 * [**Hyper**](http://brettterpstra.com/2012/12/08/a-useful-caps-lock-key/) Control, Shift, Option and Command] key, 
 * **Meh**: Alt+Ctrl+Shift
 * bilingual-friendly **Alt+Shift** key
-* ...
+* unicode input up to at least 0xfff
+* [...](http://ergodox-ez.com/ergodox_ez_keymap_highres.png)
 
 Customization:
 * [Seth Herr's ErgoDox Keymap Repository](https://github.com/sethherr/ergodox_keymaps)
@@ -27,7 +28,7 @@ The compact and ergonomic open-source ErgoDox mechanical keyboard, fully assembl
 * two independent halves connected by a 3.5mm jack cable (replace cable for custom length)
 * a full 2-year manufacturer's warranty, made in Taiwan
 * an injection-molded ABS plastic case
-* a Teensy micro-controller running firmware ([QMK](https://github.com/sethherr/ergodox_keymaps)) with support for N-key rollover (NKRO) and mouse keys for fully customizable layouts
+* a Teensy 2 (32 KB) micro-controller running firmware ([QMK](https://github.com/sethherr/ergodox_keymaps)) with support for N-key rollover (NKRO) and mouse keys for fully customizable layouts
 
 Options: 
 * Printed keycaps come in DSA (flat) profile. Blank keycaps come in DCS (sculptured) profile.
@@ -38,6 +39,7 @@ Options:
 >As for the “one handed pirate” – these are two keyboards, basically. Your computer will see them as two USB keyboards. If you buy a “normal” unit you get a single keyboard with a TRRS interconnect.
 
 #### Unofficial Accessories
+- home row indicators, e.g. [Part # 223-999-0253](<http://shop.hooleon.com>)
 - [o-ring dampers](http://www.wasdkeyboards.com/index.php/cherry-mx-rubber-o-ring-switch-dampeners-125pcs.html)
 - wrist wrests: [graffiti wrist rests](http://www.grifiti.com/products/ergodox-fat-wrist-pad-set-custom-fit-massdrop-split-keyboard-set)
 - DIY keyboard legs... tilt/tent kit screw size is M3 or M4(?)
