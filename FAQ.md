@@ -19,3 +19,6 @@ As for the “one handed pirate” – these are two keyboards, basically. Your 
 
 ### Where do we submit our Ergo-dox EZ workspace pictures when the time comes?
 "As for photos, you MUST send them to contact@ergodox-ez.com :) That is absolutely a requirement :) I should have added it in the campaign rules somewhere."
+
+### Basic Troubleshooting
+Make sure the cables are plugged all the way in. Try unplugging and plugging the keyboard back in. Send support inquiry to [contact@ergodox-ez.com](contact@ergodox-ez.com).
