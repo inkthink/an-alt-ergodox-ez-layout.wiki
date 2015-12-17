@@ -1,5 +1,5 @@
-* Official Website: [(ErgoDox EZ)](http://ergodox-ez.com/)
-* [Deskthority](http://deskthority.net/wiki/ErgoDox) about the ErgoDox
+* The Official Website: [(ErgoDox EZ)](http://ergodox-ez.com/)
+* [Deskthority](http://deskthority.net/wiki/ErgoDox) ErgoDox article
 
 ### The Software
 * Official Firmware Repository: [QMK firmware](https://github.com/jackhumbert/qmk_firmware/wiki)
