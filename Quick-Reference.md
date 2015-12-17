@@ -12,7 +12,6 @@ Special Keys:
 * [**Hyper**](http://brettterpstra.com/2012/12/08/a-useful-caps-lock-key/) Control, Shift, Option and Command] key, 
 * **Meh**: Alt+Ctrl+Shift
 * bilingual-friendly **Alt+Shift** key
-* unicode input up to at least 0xfff
 * Other features: [Default Keymap](http://ergodox-ez.com/ergodox_ez_keymap_highres.png) as shipped
 
 Customization:
@@ -28,7 +27,7 @@ The compact and ergonomic open-source ErgoDox mechanical keyboard, fully assembl
 * two independent halves connected by a 3.5mm jack cable (replace cable for custom length)
 * a full 2-year manufacturer's warranty, made in Taiwan. No aquarium-dunk coverage, but fish food may be provided if you wish to void your warranty thus. Flashing alternative firmware and changing keycaps are covered. Opening the case is not.
 * an injection-molded ABS plastic case
-* a Teensy 2 (32 KB) micro-controller running firmware ([QMK](https://github.com/sethherr/ergodox_keymaps)) with support for N-key rollover (NKRO) and mouse keys for fully customizable layouts
+* a Teensy 2 (32 KB) micro-controller running ([QMK](https://github.com/sethherr/ergodox_keymaps)) firmware with support for N-key rollover (NKRO), unicode input up to at least 0xfff, mouse keys, and fully customizable layouts
 
 Options: 
 * Printed keycaps come in DSA (flat) profile. Blank keycaps come in DCS (sculptured) profile.
