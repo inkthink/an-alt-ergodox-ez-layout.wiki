@@ -8,7 +8,7 @@ See Seth Herr's [Graphical Tool Guide](https://github.com/sethherr/ergodox_keyma
 They were easy enough to add in. 
 
 ### The Left Mouse Click is issuing a middle mouse click?
-Fix: https://cdn.rawgit.com/jackhumbert/qmk_firmware/master/keyboard/ergodox_ez/ergodox_ez.hex contact@ergodox-ez.com if you're wondering how to flash it.
+[Download the fix](https://cdn.rawgit.com/jackhumbert/qmk_firmware/master/keyboard/ergodox_ez/ergodox_ez.hex) and contact@ergodox-ez.com if you're wondering how to flash it.
 
 ### Can you clarify how the one-handed pirate works? 
 As for the “one handed pirate” – these are two keyboards, basically. Your computer will see them as two USB keyboards. If you buy a “normal” unit you get a single keyboard with a TRRS interconnect.
