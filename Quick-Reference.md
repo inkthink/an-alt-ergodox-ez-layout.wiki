@@ -8,7 +8,7 @@
 
 [Default Keymap](http://ergodox-ez.com/ergodox_ez_keymap_highres.png) as shipped includes:
 * Special Layers: Coder symbol & keypad layer, Mouse and right-hand Media key layer, 
-* Special Keys: [**Hyper**](http://brettterpstra.com/2012/12/08/a-useful-caps-lock-key/) (Control, Shift, Option and Command) key, **Meh** (Alt+Ctrl+Shift), bilingual-friendly **Alt+Shift** key, ...
+* Special Keys: [**Hyper**](http://brettterpstra.com/2012/12/08/a-useful-caps-lock-key/) (Control, Shift, Option and Command), **Meh** (Alt+Ctrl+Shift), bilingual-friendly **Alt+Shift** key, ...
 
 Custom Layouts:
 * Guide and Share: [Seth Herr's ErgoDox Keymap Repository](https://github.com/sethherr/ergodox_keymaps)
