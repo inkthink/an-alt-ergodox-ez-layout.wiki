@@ -1,21 +1,21 @@
-How do I customize the keyboard?
+### How do I customize the keyboard?
 See Seth Herr's [Graphical Tool Guide](https://github.com/sethherr/ergodox_keymaps#building-your-own-layout) and/or instructions on [Fusion Readme](https://github.com/ErgoDox-EZ/reactor#general-process) as well as the [firmware ](https://github.com/jackhumbert/qmk_firmware/). More complex operations like the Hyper/Meh and press and hold aren’t supported by any of the online configurators yet.
 
-Can I remap any key to any position I want?
+### Can I remap any key to any position I want?
 "You can, however, completely transform it. Decide what each key does, and even create entirely new layers of keys. The default firmware has a dedicated layer for numbers and coder-friendly symbols, and a layer with media keys and mouse keys. It also supports N-key rollover out of the box. Then again, you can customize it any way you like." From the campaign [page](https://www.indiegogo.com/projects/ergodox-ez-an-incredible-mechanical-keyboard/x/10804964#/).
 
-Why the Mouse keys?
+### Why the Mouse keys?
 They were easy enough to add in. 
 
-The Left Mouse Click is issuing a middle mouse click?
+### The Left Mouse Click is issuing a middle mouse click?
 Fix: https://cdn.rawgit.com/jackhumbert/qmk_firmware/master/keyboard/ergodox_ez/ergodox_ez.hex contact@ergodox-ez.com if you're wondering how to flash it.
 
-Can you clarify how the one-handed pirate works? 
+### Can you clarify how the one-handed pirate works? 
 As for the “one handed pirate” – these are two keyboards, basically. Your computer will see them as two USB keyboards. If you buy a “normal” unit you get a single keyboard with a TRRS interconnect.
 
-When will I receive my keyboard? 
+### When will I receive my keyboard? 
 "During Dec, we hope to ship to everyone who purchased from the start of the campaign to Oct 20. Some of these will arrive in Jan, of course, as they'll ship near the end of the month. Then we'll just continue manufacturing and shipping. Current orders will probably be fulfilled around Feb."
 "Keep an eye out for a UPS notice."
 
-Where do we submit our Ergo-dox EZ workspace pictures when the time comes?
+### Where do we submit our Ergo-dox EZ workspace pictures when the time comes?
 "As for photos, you MUST send them to contact@ergodox-ez.com :) That is absolutely a requirement :) I should have added it in the campaign rules somewhere."
