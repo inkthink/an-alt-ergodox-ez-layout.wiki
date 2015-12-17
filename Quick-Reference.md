@@ -6,7 +6,7 @@
 * Official Firmware Repository: [QMK firmware](https://github.com/jackhumbert/qmk_firmware/wiki)
 * Default Firmware [Keyboard Layout](http://ergodox-ez.com/ergodox_ez_keymap_highres.png) as shipped
 
-[Default Keymap](http://ergodox-ez.com/ergodox_ez_keymap_highres.png) as shipped:
+[Default Keymap](http://ergodox-ez.com/ergodox_ez_keymap_highres.png) as shipped includes:
 * Special Layers: Coder symbol & keypad layer, Mouse and right-hand Media key layer, 
 * Special Keys: [**Hyper**](http://brettterpstra.com/2012/12/08/a-useful-caps-lock-key/) (Control, Shift, Option and Command) key, **Meh** (Alt+Ctrl+Shift), bilingual-friendly **Alt+Shift** key, ...
 
