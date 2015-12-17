@@ -16,9 +16,10 @@ Custom Layouts:
 * Implement your layout: [Massdrop graphical configuration tool](https://www.massdrop.com/ext/ergodox)
 * Customize and compile the ErgoDox firmware, created by Jack Humbert: [ErgoDox EZ keymap in C](https://github.com/jackhumbert/qmk_firmware/blob/master/keyboard/ergodox_ez/keymaps/keymap_default.c)
 Work in Progress:
+* support for more complex operations like the Hyper/Meh and press and hold in the online configurators
 * [Fusion Repository](https://github.com/ErgoDox-EZ/fusion) and [Demo](http://rocketcode.nl/fusion/)
 
-Other Layouts:
+Other Layouts, not in repos:
 * [Daniel Cardin's](https://tinyurl.com/hgcy39b)
 
 ### The Hardware
