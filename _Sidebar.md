@@ -9,7 +9,7 @@
 
 Compiling Firmware:
 - [General Process](https://github.com/ErgoDox-EZ/reactor#general-process)
- - [Mac how-to](https://github.com/ErgoDox-EZ/reactor#mac-osx)
+- [Mac how-to](https://github.com/ErgoDox-EZ/reactor#mac-osx)
  - [work-in-progress Demo](http://rocketcode.nl/fusion/)
 - [QMK firmware](https://github.com/jackhumbert/qmk_firmware/blob/master/keyboard/ergodox_ez/keymaps/keymap_default.c)
 
