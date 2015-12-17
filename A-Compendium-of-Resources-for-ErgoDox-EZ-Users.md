@@ -1,5 +1,5 @@
 * The Official Website: [(ErgoDox EZ)](http://ergodox-ez.com/) 
- ** Indiegoqgo Campaign Founder: [Erez Zukerman](https://plus.google.com/+ErezZukerman)
+* Indiegogo Campaign Founder: [Erez Zukerman](https://plus.google.com/+ErezZukerman)
 * [Deskthority](http://deskthority.net/wiki/ErgoDox) ErgoDox article
 
 ### The Software
