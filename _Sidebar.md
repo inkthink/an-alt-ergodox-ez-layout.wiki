@@ -4,6 +4,7 @@
 
 * [Default Layout](http://ergodox-ez.com/ergodox_ez_keymap_highres.png)
 * [Massdrop graphical configuration tool](https://www.massdrop.com/ext/ergodox)
+* [Seth Herr's Guide and Repo](https://github.com/sethherr/ergodox_keymaps)
 
 Compiling Firmware:
 * [General Process](https://github.com/ErgoDox-EZ/reactor#general-process)
