@@ -31,7 +31,7 @@ The compact and ergonomic open-source ErgoDox mechanical keyboard, fully assembl
 
 Options: 
 * Printed keycaps come in DSA (flat) profile. Blank keycaps come in DCS (sculptured) profile.
-* Tilt/Tent kit: six rubber-footed metal legs for custom tilt (front-to-back) and tent (side-to-side) angle adjustments of each keyboard half
+* Tilt/Tent kit: six rubber-footed metal legs for custom tilt (front-to-back) and tent (side-to-side) angle adjustments of each keyboard half, standard thumb screw size
 * wing wrist rest
 * one-handed version, seen by computer as 2 keyboards
 
