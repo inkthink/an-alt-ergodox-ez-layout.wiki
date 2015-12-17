@@ -13,7 +13,7 @@ Special Keys:
 * **Meh**: Alt+Ctrl+Shift
 * bilingual-friendly **Alt+Shift** key
 * unicode input up to at least 0xfff
-* [...](http://ergodox-ez.com/ergodox_ez_keymap_highres.png)
+* Other features: [Default Keymap](http://ergodox-ez.com/ergodox_ez_keymap_highres.png) as shipped
 
 Customization:
 * [Seth Herr's ErgoDox Keymap Repository](https://github.com/sethherr/ergodox_keymaps)
