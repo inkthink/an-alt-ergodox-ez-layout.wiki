@@ -38,11 +38,12 @@ Options:
 >As for the “one handed pirate” – these are two keyboards, basically. Your computer will see them as two USB keyboards. If you buy a “normal” unit you get a single keyboard with a TRRS interconnect.
 
 #### Unofficial Accessories
-Theoretical:
-- custom keyboard legs
-- custom 
-- custom wrist wrests: [graffiti wrist rests](http://www.grifiti.com/products/ergodox-fat-wrist-pad-set-custom-fit-massdrop-split-keyboard-set)
-- custom keycaps: WASD, Signature, Amazon, 
+- [o-ring dampers](http://www.wasdkeyboards.com/index.php/cherry-mx-rubber-o-ring-switch-dampeners-125pcs.html)
+- wrist wrests: [graffiti wrist rests](http://www.grifiti.com/products/ergodox-fat-wrist-pad-set-custom-fit-massdrop-split-keyboard-set)
+- DIY keyboard legs... tilt/tent kit screw size is M3 or M4(?)
+- custom 3.5mm and/or USB cables
+- keycaps: WASD, Signature, Amazon, 
+- Bluetooth adapters, e.g. [Nulaxy](https://www.indiegogo.com/projects/keyboard-mouse-bluetooth-adapter/x/10804964#/)
 
 ### Articles, Reviews, Experiences
 * [makeuseof: Why Hardware Startups Are Hard: Bringing the ErgoDox to Life](http://www.makeuseof.com/tag/time-founding-hardware-startup/)
