@@ -16,7 +16,7 @@ Special Keys:
 
 Customization:
 * [Seth Herr's ErgoDox Keymap Repository](https://github.com/sethherr/ergodox_keymaps)
-* Plan your layout: [Keyboard Layout Editor](http://www.keyboard-layout-editor.com/#/)
+* Plan your layout: [Keyboard Layout Editor](http://www.keyboard-layout-editor.com/#/), choose ErgoDox from the Preset drop-down menu.
 * [Massdrop graphical configuration tool](https://www.massdrop.com/ext/ergodox)
 * Customize and compile the ErgoDox firmware, created by Jack Humbert: [ErgoDox EZ keymap in C](https://github.com/jackhumbert/qmk_firmware/blob/master/keyboard/ergodox_ez/keymaps/keymap_default.c)
 * Work-in-Progress: [Fusion Repository](https://github.com/ErgoDox-EZ/fusion) and [Demo](http://rocketcode.nl/fusion/)
