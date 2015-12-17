@@ -42,6 +42,7 @@ Theoretical:
 - custom keyboard legs
 - custom 
 - custom wrist wrests: [graffiti wrist rests](http://www.grifiti.com/products/ergodox-fat-wrist-pad-set-custom-fit-massdrop-split-keyboard-set)
+- custom keycaps: WASD, Signature, Amazon, 
 
 ### Articles, Reviews, Experiences
 * [makeuseof: Why Hardware Startups Are Hard: Bringing the ErgoDox to Life](http://www.makeuseof.com/tag/time-founding-hardware-startup/)
