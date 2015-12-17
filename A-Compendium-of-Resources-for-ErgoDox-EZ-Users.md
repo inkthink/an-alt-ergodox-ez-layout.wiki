@@ -34,6 +34,7 @@ Options:
 * Tilt/Tent kit: six rubber-footed metal legs for custom tilt (front-to-back) and tent (side-to-side) angle adjustments of each keyboard half
 * wing wrist rest
 * one-handed version, seen by computer as 2 keyboards
+
 >As for the “one handed pirate” – these are two keyboards, basically. Your computer will see them as two USB keyboards. If you buy a “normal” unit you get a single keyboard with a TRRS interconnect.
 
 ### Articles, Reviews, Experiences
