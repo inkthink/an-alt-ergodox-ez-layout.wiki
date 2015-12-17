@@ -7,6 +7,12 @@
 * [Seth Herr's ErgoDox Keymap Repository](https://github.com/sethherr/ergodox_keymaps)
 
 ### The Hardware
+A fully assembled ErgoDox keyboard with 
+* a full 2-year manufacturer's warranty
+* an injection-molded ABS plastic case
+* optional printed keycaps
+* optional accessories: Tilt/Tent kit and Wing wrist rest
+* customizable, open-source firmware (QMK) with support for N-key rollover (NKRO) and mouse keys
 
 ### Articles, Reviews, Experiences
 * [makeuseof: Why Hardware Startups Are Hard: Bringing the ErgoDox to Life](http://www.makeuseof.com/tag/time-founding-hardware-startup/)
