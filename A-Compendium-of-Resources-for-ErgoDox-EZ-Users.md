@@ -5,6 +5,7 @@
 ### The Software
 * Official Firmware Repository: [QMK firmware](https://github.com/jackhumbert/qmk_firmware/wiki)
 * [Seth Herr's ErgoDox Keymap Repository](https://github.com/sethherr/ergodox_keymaps)
+* Default Firmware: image of [Keyboard Layout](http://ergodox-ez.com/ergodox_ez_keymap_highres.png) as shipped
 
 ### The Hardware
 The compact and ergonomic open-source ErgoDox keyboard, fully assembled with 
