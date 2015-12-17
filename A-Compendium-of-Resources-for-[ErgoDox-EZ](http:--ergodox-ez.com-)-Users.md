@@ -1,4 +1,3 @@
-## A Compendium of Resources for [ErgoDox EZ](http://ergodox-ez.com/) Users
 * Official Website: [(ErgoDox EZ)](http://ergodox-ez.com/)
 * [Deskthority](http://deskthority.net/wiki/ErgoDox) about the ErgoDox
 
