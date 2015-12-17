@@ -5,7 +5,7 @@ See
 More complex operations like the Hyper/Meh and press and hold aren’t supported by any of the online configurators yet.
 
 ### Can I remap any key to any position I want?
-"You can, however, completely transform it. Decide what each key does, and even create entirely new layers of keys. The default firmware has a dedicated layer for numbers and coder-friendly symbols, and a layer with media keys and mouse keys. It also supports N-key rollover out of the box. Then again, you can customize it any way you like." From the campaign [page](https://www.indiegogo.com/projects/ergodox-ez-an-incredible-mechanical-keyboard/x/10804964#/).
+"...You can, however, completely transform it. Decide what each key does, and even create entirely new layers of keys. The default firmware has a dedicated layer for numbers and coder-friendly symbols, and a layer with media keys and mouse keys. It also supports N-key rollover out of the box. Then again, you can customize it any way you like." From the campaign [page](https://www.indiegogo.com/projects/ergodox-ez-an-incredible-mechanical-keyboard/x/10804964#/).
 
 ### Why the Mouse keys?
 They were easy enough to add in. 
