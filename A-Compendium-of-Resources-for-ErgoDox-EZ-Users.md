@@ -18,7 +18,7 @@ The compact and ergonomic open-source ErgoDox keyboard, fully assembled with
 
 Options: 
 * printed keycaps
-* Tilt/Tent kit: six metal legs with rubber feet allow custom tilt (front-to-back) and tent (side-to-side) angle adjustments of each half on the desk
+* Tilt/Tent kit: six rubber-footed metal legs for custom tilt (front-to-back) and tent (side-to-side) angle adjustments of each keyboard half on the desk
 * wing wrist rest
 
 ### Articles, Reviews, Experiences
