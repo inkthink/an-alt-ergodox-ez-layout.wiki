@@ -1,6 +1,6 @@
 * [ErgoDox EZ campaign](http://ergodox-ez.com/) 
-* [Erez Zukerman](https://plus.google.com/+ErezZukerman)
 * [contact@ergodox-ez.com](contact@ergodox-ez.com)
+* [Erez Zukerman](https://plus.google.com/+ErezZukerman)
 
 * [Default Layout](http://ergodox-ez.com/ergodox_ez_keymap_highres.png)
 * [Massdrop graphical configuration tool](https://www.massdrop.com/ext/ergodox)
