@@ -30,7 +30,7 @@ The compact and ergonomic open-source ErgoDox mechanical keyboard, fully assembl
 * a Teensy micro-controller running firmware ([QMK](https://github.com/sethherr/ergodox_keymaps)) with support for N-key rollover (NKRO) and mouse keys for fully customizable layouts
 
 Options: 
-* printed keycaps
+* Printed keycaps come in DSA (flat) profile. Blank keycaps come in DCS (sculptured) profile.
 * Tilt/Tent kit: six rubber-footed metal legs for custom tilt (front-to-back) and tent (side-to-side) angle adjustments of each keyboard half
 * wing wrist rest
 
