@@ -37,6 +37,12 @@ Options:
 
 >As for the “one handed pirate” – these are two keyboards, basically. Your computer will see them as two USB keyboards. If you buy a “normal” unit you get a single keyboard with a TRRS interconnect.
 
+#### Unofficial Accessories
+Theoretical:
+- custom keyboard legs
+- custom 
+- custom wrist wrests: [graffiti wrist rests](http://www.grifiti.com/products/ergodox-fat-wrist-pad-set-custom-fit-massdrop-split-keyboard-set)
+
 ### Articles, Reviews, Experiences
 * [makeuseof: Why Hardware Startups Are Hard: Bringing the ErgoDox to Life](http://www.makeuseof.com/tag/time-founding-hardware-startup/)
 * [The Evolution And Commercialization Of The ErgoDox Keyboard](http://trauring.org/the-evolution-and-commercialization-of-the-ergodox-keyboard/)
