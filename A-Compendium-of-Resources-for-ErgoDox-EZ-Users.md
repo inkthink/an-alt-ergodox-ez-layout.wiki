@@ -4,7 +4,6 @@
 
 ### The Software
 * Official Firmware Repository: [QMK firmware](https://github.com/jackhumbert/qmk_firmware/wiki)
-* [Seth Herr's ErgoDox Keymap Repository](https://github.com/sethherr/ergodox_keymaps)
 * Default Firmware [Keyboard Layout](http://ergodox-ez.com/ergodox_ez_keymap_highres.png) as shipped
 
 Layout Features, Default:
@@ -14,6 +13,11 @@ Special Keys:
 * **Meh**: Alt+Ctrl+Shift
 * bilingual-friendly **Alt+Shift** key
 * ...
+
+Customization:
+* [Seth Herr's ErgoDox Keymap Repository](https://github.com/sethherr/ergodox_keymaps)
+* [Massdrop graphical configuration tool](https://www.massdrop.com/ext/ergodox)
+* Work-in-Progress, not yet functional: [Fusion Repository](https://github.com/ErgoDox-EZ/fusion) and [Demo](http://rocketcode.nl/fusion/)
 
 ### The Hardware
 The compact and ergonomic open-source ErgoDox mechanical keyboard, fully assembled with 
