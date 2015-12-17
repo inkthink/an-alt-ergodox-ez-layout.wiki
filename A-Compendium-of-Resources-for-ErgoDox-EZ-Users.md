@@ -8,17 +8,16 @@
 * Default Firmware: image of [Keyboard Layout](http://ergodox-ez.com/ergodox_ez_keymap_highres.png) as shipped
 
 ### The Hardware
-The compact and ergonomic open-source ErgoDox keyboard, fully assembled with 
-* mechanical key switches
-* USB jack and starter cable (replace for cable for custom length)
-* two independent halves connected by a standard (easily replaceable) 3.5mm jack cable
-* a full 2-year manufacturer's warranty
+The compact and ergonomic open-source ErgoDox mechanical keyboard, fully assembled with 
+* USB jack and starter cable (replace cable for custom length)
+* two independent halves connected by a 3.5mm jack cable (replace cable for custom length)
+* a full 2-year manufacturer's warranty, made in Taiwan
 * an injection-molded ABS plastic case
-* a Teensy micro-controller running firmware (QMK) with support for N-key rollover (NKRO) and mouse keys for fully customizable layouts
+* a Teensy micro-controller running firmware ([QMK](https://github.com/sethherr/ergodox_keymaps)) with support for N-key rollover (NKRO) and mouse keys for fully customizable layouts
 
 Options: 
 * printed keycaps
-* Tilt/Tent kit: six rubber-footed metal legs for custom tilt (front-to-back) and tent (side-to-side) angle adjustments of each keyboard half on the desk
+* Tilt/Tent kit: six rubber-footed metal legs for custom tilt (front-to-back) and tent (side-to-side) angle adjustments of each keyboard half
 * wing wrist rest
 
 ### Articles, Reviews, Experiences
