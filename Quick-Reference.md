@@ -1,6 +1,6 @@
 * The Official Website: [(ErgoDox EZ)](http://ergodox-ez.com/) 
 * Indiegogo Campaign Founder: [Erez Zukerman](https://plus.google.com/+ErezZukerman)
-* [Deskthority](http://deskthority.net/wiki/ErgoDox) ErgoDox article
+* Where to Submit Workspace Photos: [contact@ergodox-ez.com](contact@ergodox-ez.com)
 
 ### The Software
 * Official Firmware Repository: [QMK firmware](https://github.com/jackhumbert/qmk_firmware/wiki)
@@ -26,7 +26,7 @@ Customization:
 The compact and ergonomic open-source ErgoDox mechanical keyboard, fully assembled with 
 * USB jack and starter cable (replace cable for custom length)
 * two independent halves connected by a 3.5mm jack cable (replace cable for custom length)
-* a full 2-year manufacturer's warranty, made in Taiwan
+* a full 2-year manufacturer's warranty, made in Taiwan. No aquarium-dunk coverage, but fish food may be provided if you wish to void your warranty thus. Flashing alternative firmware and changing keycaps are covered. Opening the case is not.
 * an injection-molded ABS plastic case
 * a Teensy 2 (32 KB) micro-controller running firmware ([QMK](https://github.com/sethherr/ergodox_keymaps)) with support for N-key rollover (NKRO) and mouse keys for fully customizable layouts
 
@@ -36,7 +36,9 @@ Options:
 * wing wrist rest
 * one-handed version, seen by computer as 2 keyboards
 
->As for the “one handed pirate” – these are two keyboards, basically. Your computer will see them as two USB keyboards. If you buy a “normal” unit you get a single keyboard with a TRRS interconnect.
+##### V.2 Maybes:
+- LED?
+- adjustable thumb cluster?
 
 #### Unofficial Accessories
 - home row indicators, e.g. [Part # 223-999-0253](<http://shop.hooleon.com>)
@@ -48,6 +50,7 @@ Options:
 - Bluetooth adapters, e.g. [Nulaxy](https://www.indiegogo.com/projects/keyboard-mouse-bluetooth-adapter/x/10804964#/)
 
 ### Articles, Reviews, Experiences
+* [Deskthority](http://deskthority.net/wiki/ErgoDox) ErgoDox article
 * [makeuseof: Why Hardware Startups Are Hard: Bringing the ErgoDox to Life](http://www.makeuseof.com/tag/time-founding-hardware-startup/)
 * [The Evolution And Commercialization Of The ErgoDox Keyboard](http://trauring.org/the-evolution-and-commercialization-of-the-ergodox-keyboard/)
 
