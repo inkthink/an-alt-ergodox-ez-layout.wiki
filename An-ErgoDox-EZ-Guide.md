@@ -1,6 +1,6 @@
 ## A Compendium of Resources for [ErgoDox EZ](http://ergodox-ez.com/) Users
 * Official Website: [(ErgoDox EZ)](http://ergodox-ez.com/)
-* History and Roots of the ErgoDox and ErgoDox EZ [Deskthority](http://deskthority.net/wiki/ErgoDox)
+* [Deskthority](http://deskthority.net/wiki/ErgoDox) about the ErgoDox
 
 ### The Hardware
 
