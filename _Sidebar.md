@@ -3,6 +3,7 @@
  - [twitter](https://twitter.com/ergodoxez)
  - [Erez Zukerman](https://plus.google.com/+ErezZukerman)
 
+Keymap Customization
 - [Default Layout](http://ergodox-ez.com/ergodox_ez_keymap_highres.png)
 - [Massdrop graphical configuration tool](https://www.massdrop.com/ext/ergodox)
 - [Seth Herr's Guide and Repo](https://github.com/sethherr/ergodox_keymaps)
