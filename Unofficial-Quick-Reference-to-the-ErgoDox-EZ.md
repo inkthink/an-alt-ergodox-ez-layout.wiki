@@ -1,4 +1,4 @@
-* The Official Website: [(ErgoDox EZ)](http://ergodox-ez.com/) [contact@ergodox-ez.com](contact@ergodox-ez.com)
+[ErgoDox EZ](http://ergodox-ez.com/) [contact@ergodox-ez.com](contact@ergodox-ez.com)
 
 ### The Software
 - Firmware: [QMK firmware](https://github.com/jackhumbert/qmk_firmware/wiki)
