@@ -1,5 +1,6 @@
 - [ErgoDox EZ campaign](http://ergodox-ez.com/) 
  - [contact@ergodox-ez.com](contact@ergodox-ez.com)
+ - [twitter](https://twitter.com/ergodoxez)
  - [Erez Zukerman](https://plus.google.com/+ErezZukerman)
 
 - [Default Layout](http://ergodox-ez.com/ergodox_ez_keymap_highres.png)
