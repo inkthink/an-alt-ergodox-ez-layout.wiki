@@ -1,8 +1,8 @@
 ### How do I customize the keyboard?
-See 
+See [Getting Started](https://github.com/jackhumbert/qmk_firmware/tree/master/keyboard/ergodox_ez#getting-started)
 - Seth Herr's [Graphical Tool Guide](https://github.com/sethherr/ergodox_keymaps#building-your-own-layout) 
-- instructions on [Fusion Readme](https://github.com/ErgoDox-EZ/reactor#general-process) and [the firmware Readme](https://github.com/jackhumbert/qmk_firmware/). 
-More complex operations like the Hyper/Meh and press and hold aren’t supported by any of the online configurators yet.
+- https://keyboard-configurator.massdrop.com/ext/ergodox
+Note that more complex operations like the Hyper/Meh and press and hold aren’t yet supported by any of the online configurators.
 
 ### Can I remap any key to any position I want?
 "...You can, however, completely transform it. Decide what each key does, and even create entirely new layers of keys. The default firmware has a dedicated layer for numbers and coder-friendly symbols, and a layer with media keys and mouse keys. It also supports N-key rollover out of the box. Then again, you can customize it any way you like." From the campaign [page](https://www.indiegogo.com/projects/ergodox-ez-an-incredible-mechanical-keyboard/x/10804964#/).
