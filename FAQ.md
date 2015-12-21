@@ -1,4 +1,4 @@
-### How do I customize the keyboard?
+### How do I customize the keyboard layout?
 See [Getting Started](https://github.com/jackhumbert/qmk_firmware/tree/master/keyboard/ergodox_ez#getting-started)
 - Seth Herr's [Graphical Tool Guide](https://github.com/sethherr/ergodox_keymaps#building-your-own-layout) 
 - https://keyboard-configurator.massdrop.com/ext/ergodox
