@@ -2,9 +2,10 @@
  - [contact@ergodox-ez.com](contact@ergodox-ez.com)
  - [twitter](https://twitter.com/ergodoxez)
  - [Erez Zukerman](https://plus.google.com/+ErezZukerman)
-
-- Keymap Customization
  - [Default Layout](http://ergodox-ez.com/ergodox_ez_keymap_highres.png)
+
+- Keycap Customization
+ - [Getting Started](https://github.com/jackhumbert/qmk_firmware/tree/master/keyboard/ergodox_ez#getting-started)
  - [Massdrop graphical configuration tool](https://www.massdrop.com/ext/ergodox)
  - [Seth Herr's Guide and Repo](https://github.com/sethherr/ergodox_keymaps)
 - Layout Planning Tools 
