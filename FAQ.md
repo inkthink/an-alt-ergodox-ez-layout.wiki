@@ -23,5 +23,8 @@ As for the “one handed pirate” – these are two keyboards, basically. Your 
 ### Where do we submit our Ergo-dox EZ workspace pictures when the time comes?
 "As for photos, you MUST send them to contact@ergodox-ez.com :) That is absolutely a requirement :) I should have added it in the campaign rules somewhere."
 
+### What are the washers for?
+If you happen to not like the positive stops on the tilt/tent kit and want infinite adjustability, just slip the washers on. The tilt/tent legs will stop clicking, but you'll be able to set even fractions of an angle if you wanted to.
+
 ### Basic Troubleshooting
 Make sure the cables are plugged all the way in. Try unplugging and plugging the keyboard back in. Send support inquiry to [contact@ergodox-ez.com](contact@ergodox-ez.com).
