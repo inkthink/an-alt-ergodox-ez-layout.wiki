@@ -1,3 +1,8 @@
+# UPDATE: [official documentation](https://github.com/ErgoDox-EZ/docs)
+Pertinent information to be merged there...
+
+***
+
 An attempt at a "cheat sheet" to consolidate scattered information about the ErgoDox EZ, for layout customization.
 
 - [[Quick Reference|Unofficial Quick Reference to the ErgoDox EZ]]
